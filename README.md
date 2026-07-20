@@ -521,7 +521,7 @@ Attribution should be visible and understandable to users. It does not need to u
 
 ## License
 
-Unless stated otherwise, the prompt text in this repository is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+Unless stated otherwise, the original prompt text and documentation in this repository are licensed under [Creative Commons Attribution 4.0 International](LICENSE).
 
 You may:
 
@@ -536,6 +536,10 @@ You must:
 - Indicate if changes were made
 
 Images, logos, trademarks, uploaded product references, and third-party materials may have separate rights and are not automatically covered by this license.
+
+Recommended attribution:
+
+> Source: [Photoshoot.app Product Photoshoot Prompts](https://github.com/photoshootapp/product-photoshoot-prompts)
 
 ---
 
