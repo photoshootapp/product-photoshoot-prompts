@@ -392,6 +392,22 @@ Mobile-first advertising photography, sharp focal point, high visual clarity, 4:
 
 ---
 
+## Fabric colorway comparison for a SKU launch
+
+**Best for:** Reviewing two photographed fabric colorways before updating an ecommerce listing.
+
+```text
+Use [SKU_REFERENCE] as the original angle and geometry. Change only the fabric panels to match [APPROVED_SWATCH]. Preserve seams, hardware, label position, and contact shadows. Keep crop, lighting, and white balance consistent so the existing image and the variant can be compared side by side.
+```
+
+**Variables:** `[SKU_REFERENCE]`, `[APPROVED_SWATCH]`, `[CROP]`.
+
+**Notes:** Use a swatch for an actual SKU. Have a reviewer compare the generated fabric hue with the physical swatch and check that the hardware and the label still match the original before publishing it. If you are planning a set, reserve time for rejected images and estimate the cost of each requested output before sending references to a provider.
+
+As a reproducible preflight example, the [Giky API public catalog](https://gikyapi.com/api/catalog) accepted a synthetic, square 2K image-to-image request shape for Seedream 5 Lite on December 6, 2026. Its catalog estimate was USD 0.039286 per output image at revision 2. The check did not fetch a reference image or produce a preview.
+
+---
+
 ## Product Preservation Checklist
 
 Before publishing an AI-generated product image, verify:
